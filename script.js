@@ -6,10 +6,10 @@
 
   const STACK = [
     { group: 'Languages & Frameworks', items: ['TypeScript', 'JavaScript', 'Node.js', 'Python', 'React'] },
-    { group: 'Databases', items: ['PostgreSQL', 'MySQL', 'MongoDB'] },
+    { group: 'Databases', items: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQLite'] },
     { group: 'Architecture', items: ['REST APIs', 'Event-driven systems', 'Clean / Layered Architecture'] },
     { group: 'Messaging', items: ['Kafka', 'RabbitMQ'] },
-    { group: 'Cloud & Platforms', items: ['AWS (Lambda, ECS, EKS, S3, API GW)', 'DigitalOcean'] },
+    { group: 'Cloud & Platforms', items: ['AWS (Lambda, ECS, EKS, S3, API GW)', 'DigitalOcean', 'Fly.io'] },
     { group: 'DevOps & CI/CD', items: ['Docker', 'Kubernetes (basics)', 'GitHub Actions', 'CircleCI'] },
     { group: 'Testing & Observability', items: ['Jest', 'Playwright', 'Datadog', 'ELK'] },
     { group: 'Security', items: ['Auth0'] },
@@ -20,9 +20,9 @@
     '/skills': {
       languages: ['TypeScript', 'JavaScript', 'Python'],
       frameworks: ['Node.js', 'React', 'Express', 'tRPC', 'FastAPI'],
-      databases: ['PostgreSQL', 'MySQL', 'MongoDB'],
+      databases: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQLite'],
       messaging: ['Kafka', 'RabbitMQ'],
-      cloud: ['AWS (Lambda, ECS, EKS, S3)', 'DigitalOcean', 'Docker', 'Kubernetes'],
+      cloud: ['AWS (Lambda, ECS, EKS, S3)', 'DigitalOcean', 'Fly.io', 'Docker', 'Kubernetes'],
     },
     '/experience': [
       { company: 'Strapi Solutions', role: 'Backend Engineer', location: 'Paris, France', start: '2023-10', end: '2026-01' },
@@ -33,6 +33,7 @@
       { name: 'Data Collector', desc: 'Centralized multi-source data ingestion pipeline', status: 'private' },
       { name: 'Mulinete', desc: 'Full-stack company data extraction platform', status: 'private' },
       { name: 'RAG API', desc: 'Retrieval-augmented Q&A API over project docs (Postgres + pgvector + Claude)', status: 'private' },
+      { name: 'Softgarden Crawler', desc: 'ATS customer discovery from Common Crawl + weekly job crawler; 761 companies, 29,897 jobs, 99.85% description coverage', status: 'public', repo: 'github.com/UncleLeggs/softgarden-crawler', live: 'softgarden-crawler.fly.dev' },
     ],
     '/score': { score: SCORE, grade: 'A', collectiveProceedings: 0, redFlags: 0 },
     '/contact': { email: 'oleg.v.maksimov@gmail.com', phone: '+33 6 52 64 23 77', linkedin: 'linkedin.com/in/olegmaksimov', location: 'Chanteheux, France' },

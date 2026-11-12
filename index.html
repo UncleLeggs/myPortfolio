@@ -163,6 +163,16 @@
       <p class="section-sub">Career signals, most recent first — modeled on the BODACC announcement feed Signalex monitors for its own watchlists.</p>
 
       <ol class="feed" id="feedList">
+        <li class="feed-item" data-tag="PRODUCT_SHIPPED">
+          <div class="feed-row">
+            <span class="feed-date">2026‑11</span>
+            <span class="feed-tag tag-good">PRODUCT_SHIPPED</span>
+            <span class="feed-title">Open-source ATS crawler shipped, with a public live dashboard</span>
+            <span class="feed-toggle" aria-hidden="true">+</span>
+          </div>
+          <div class="feed-detail">Discovers an ATS vendor's customers from Common Crawl and crawls 29,897 job listings across 761 companies weekly, reaching 99.85% description coverage. Three career-site generations, an undocumented paginated API, and a resolver for tenants whose job pages live on another host. Crawl, publish and deploy are chained in GitHub Actions. Source and dashboard are both public.</div>
+        </li>
+
         <li class="feed-item" data-tag="ROLE_CONCLUDED">
           <div class="feed-row">
             <span class="feed-date">2026‑01</span>
@@ -258,10 +268,10 @@
       <noscript>
         <ul>
           <li><strong>Languages & Frameworks:</strong> TypeScript, JavaScript, Node.js, Python, React</li>
-          <li><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB</li>
+          <li><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB, SQLite</li>
           <li><strong>Architecture:</strong> REST APIs, Event-driven systems, Clean / Layered Architecture</li>
           <li><strong>Messaging:</strong> Kafka, RabbitMQ</li>
-          <li><strong>Cloud & Platforms:</strong> AWS (Lambda, ECS, EKS, S3, API Gateway), DigitalOcean</li>
+          <li><strong>Cloud & Platforms:</strong> AWS (Lambda, ECS, EKS, S3, API Gateway), DigitalOcean, Fly.io</li>
           <li><strong>DevOps & CI/CD:</strong> Docker, Kubernetes (basics), GitHub Actions, CircleCI</li>
           <li><strong>Testing & Observability:</strong> Jest, Playwright, Datadog, ELK</li>
           <li><strong>Security:</strong> Auth0</li>
@@ -275,7 +285,7 @@
   <section class="section section-alt" id="sources">
     <div class="wrap">
       <h2><span class="num">04</span> Data Sources</h2>
-      <p class="section-sub">Four independent platforms, built and shipped. Repos are private — happy to walk through the code live.</p>
+      <p class="section-sub">Five independent platforms, built and shipped. Four repos are private — happy to walk through the code live. The fifth is open source, with a live dashboard you can open right now.</p>
 
       <div class="source-grid">
         <article class="source-card">
@@ -328,6 +338,20 @@
             <li>Node.js</li><li>TypeScript</li><li>Postgres</li><li>pgvector</li><li>Claude</li><li>Jest</li>
           </ul>
           <a class="source-link" href="mailto:oleg.v.maksimov@gmail.com?subject=RAG%20API%20walkthrough">Request a walkthrough →</a>
+        </article>
+
+        <article class="source-card">
+          <div class="source-head">
+            <span class="source-status status-live">● LIVE</span>
+            <span class="source-id">SOFTGARDEN_CRAWLER</span>
+          </div>
+          <h3>ATS Discovery &amp; Job Crawler</h3>
+          <p>Finds every customer of an applicant-tracking system in the Common Crawl index, then crawls their listings weekly across three different career-site generations. <strong>761 live customers, 29,897 open jobs, 99.85% with full descriptions.</strong> Crawl, publish and deploy are chained in GitHub Actions — it redeploys its own dashboard on every run. Zero runtime dependencies, 66 tests.</p>
+          <ul class="source-tags">
+            <li>Node.js</li><li>Common Crawl</li><li>SQLite</li><li>Postgres</li><li>Docker</li><li>GitHub Actions</li><li>Fly.io</li>
+          </ul>
+          <a class="source-link" href="https://softgarden-crawler.fly.dev" target="_blank" rel="noopener">Open the live dashboard →</a>
+          <a class="source-link" href="https://github.com/UncleLeggs/softgarden-crawler" target="_blank" rel="noopener">Read the source on GitHub →</a>
         </article>
       </div>
     </div>
