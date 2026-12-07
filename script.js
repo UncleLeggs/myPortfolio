@@ -34,6 +34,7 @@
       { name: 'Mulinete', desc: 'Full-stack company data extraction platform', status: 'private' },
       { name: 'RAG API', desc: 'Retrieval-augmented Q&A API over project docs (Postgres + pgvector + Claude)', status: 'private' },
       { name: 'Softgarden Crawler', desc: 'ATS customer discovery from Common Crawl + weekly job crawler; 761 companies, 29,897 jobs, 99.85% description coverage', status: 'public', repo: 'github.com/UncleLeggs/softgarden-crawler', live: 'softgarden-crawler.fly.dev' },
+      { name: 'Vehicle-Catalogue API', desc: 'Crawler for a Luxembourg vehicle marketplace + a Fastify/PostgreSQL reference API typed end-to-end to a React client; keyset pagination, faceted search, privacy-minimising contact flow, Dockerized', status: 'public', repo: 'github.com/UncleLeggs/vehicle-catalogue-api', live: 'luxauto-api.onrender.com' },
     ],
     '/score': { score: SCORE, grade: 'A', collectiveProceedings: 0, redFlags: 0 },
     '/contact': { email: 'oleg.v.maksimov@gmail.com', phone: '+33 6 52 64 23 77', linkedin: 'linkedin.com/in/olegmaksimov', location: 'Chanteheux, France' },
