@@ -31,7 +31,7 @@
       <span class="brand-mark">M://</span><span class="brand-name">signal.maksimov</span>
     </a>
     <nav class="nav" aria-label="Primary">
-      <a href="#score">Score</a>
+      <a href="#summary">Summary</a>
       <a href="#feed">Timeline</a>
       <a href="#stack">Stack</a>
       <a href="#sources">Projects</a>
@@ -48,7 +48,7 @@
     </button>
   </div>
   <nav id="mobileNav" class="mobile-nav" aria-label="Mobile">
-    <a href="#score">Score</a>
+    <a href="#summary">Summary</a>
     <a href="#feed">Timeline</a>
     <a href="#stack">Stack</a>
     <a href="#sources">Projects</a>
@@ -109,25 +109,13 @@
     </div>
   </section>
 
-  <!-- ============ SCORE ============ -->
-  <section class="section" id="score">
+  <!-- ============ SIGNAL SUMMARY ============ -->
+  <section class="section" id="summary">
     <div class="wrap">
-      <h2><span class="num">01</span> Health Score</h2>
-      <p class="section-sub">Computed the same way Signalex scores a company: start at 100, subtract real risk, credit what's verifiable.</p>
+      <h2><span class="num">01</span> Signal Summary</h2>
+      <p class="section-sub">The signals that matter, surfaced the same way Signalex flags what's material about a company — verifiable strengths first, context noted honestly.</p>
 
-      <div class="score-grid">
-        <div class="score-gauge-card">
-          <div class="gauge" id="gauge" role="img" aria-label="Health score 94 out of 100, Grade A">
-            <div class="gauge-inner">
-              <span class="gauge-num" id="gaugeNum">0</span>
-              <span class="gauge-max">/100</span>
-              <span class="gauge-grade">GRADE <strong>A</strong></span>
-            </div>
-          </div>
-          <p class="gauge-caption">0 collective proceedings · 0 unexplained gaps · 0 red flags</p>
-        </div>
-
-        <ul class="signal-list">
+      <ul class="signal-list">
           <li class="signal signal-pos">
             <span class="signal-icon">✓</span>
             <div><strong>Delivery Reliability</strong><p>99%+ production uptime sustained via automated testing, CI/CD and proactive on-call ownership.</p></div>
@@ -153,7 +141,6 @@
             <div><strong>Self-Directed Path</strong><p>Left an Engineering degree at ISTécnico (Lisbon) to build full-time — six years of shipped production systems since. The track record is the credential.</p></div>
           </li>
         </ul>
-      </div>
     </div>
   </section>
 
@@ -394,7 +381,6 @@
         <button type="button" class="chip chip-btn" data-cmd="GET /skills">GET /skills</button>
         <button type="button" class="chip chip-btn" data-cmd="GET /experience">GET /experience</button>
         <button type="button" class="chip chip-btn" data-cmd="GET /projects">GET /projects</button>
-        <button type="button" class="chip chip-btn" data-cmd="GET /score">GET /score</button>
         <button type="button" class="chip chip-btn" data-cmd="GET /contact">GET /contact</button>
       </div>
     </div>
