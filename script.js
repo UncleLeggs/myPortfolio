@@ -2,8 +2,6 @@
   'use strict';
 
   /* ---------- Data (edit here to update the page) ---------- */
-  const SCORE = 94;
-
   const STACK = [
     { group: 'Languages & Frameworks', items: ['TypeScript', 'JavaScript', 'Node.js', 'Python', 'React'] },
     { group: 'Databases', items: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQLite'] },
@@ -36,7 +34,6 @@
       { name: 'Data Collector', desc: 'Centralized multi-source data ingestion pipeline', status: 'private' },
       { name: 'Mulinete', desc: 'Full-stack company data extraction platform', status: 'private' },
     ],
-    '/score': { score: SCORE, grade: 'A', collectiveProceedings: 0, redFlags: 0 },
     '/contact': { email: 'oleg.v.maksimov@gmail.com', phone: '+33 6 52 64 23 77', linkedin: 'linkedin.com/in/olegmaksimov', location: 'Chanteheux, France' },
   };
 
@@ -59,36 +56,6 @@
     mobileNav.classList.remove('open');
     navToggle.setAttribute('aria-expanded', 'false');
   }));
-
-  /* ---------- Gauge animation (IntersectionObserver-triggered count-up) ---------- */
-  const gauge = $('#gauge');
-  const gaugeNum = $('#gaugeNum');
-  let gaugeAnimated = false;
-
-  function animateGauge() {
-    if (gaugeAnimated) return;
-    gaugeAnimated = true;
-    const duration = 1400;
-    const start = performance.now();
-    function tick(now) {
-      const t = Math.min(1, (now - start) / duration);
-      const eased = 1 - Math.pow(1 - t, 3);
-      const current = Math.round(eased * SCORE);
-      gaugeNum.textContent = current;
-      gauge.style.setProperty('--pct', (eased * SCORE).toFixed(1));
-      if (t < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  }
-
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) { animateGauge(); io.disconnect(); } });
-    }, { threshold: 0.4 });
-    io.observe(gauge);
-  } else {
-    animateGauge();
-  }
 
   /* ---------- Hero typewriter ---------- */
   const typeLine = $('#typeLine');
@@ -192,7 +159,6 @@
     '  GET /skills          list monitored stack',
     '  GET /experience      employment history',
     '  GET /projects        shipped platforms',
-    '  GET /score           current health score',
     '  GET /contact         contact details',
     '  clear                clear the console',
   ].join('\n');
