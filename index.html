@@ -101,8 +101,9 @@
           <div><span class="label">Languages</span><span class="val">UA · PT · EN(C2) · RU(C2) · FR(B1–B2)</span></div>
         </div>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="mailto:oleg.v.maksimov@gmail.com">Request Access — Email Me</a>
-          <a class="btn btn-ghost" href="assets/Oleg_Maksimov_CV.pdf" download>Download Full Report (PDF)</a>
+          <a class="btn btn-primary" href="mailto:oleg.v.maksimov@gmail.com">Email me →</a>
+          <a class="btn btn-ghost" href="assets/Oleg_Maksimov_CV.pdf" download>Download CV (PDF)</a>
+          <a class="btn btn-ghost" href="https://linkedin.com/in/olegmaksimov" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
       </div>
     </div>
@@ -148,8 +149,8 @@
             <div><strong>Stack Breadth</strong><p>TypeScript · Node.js · Python · React · PostgreSQL · MySQL · MongoDB — across two companies, production-proven.</p></div>
           </li>
           <li class="signal signal-neu">
-            <span class="signal-icon">−6</span>
-            <div><strong>Formal Education</strong><p>Bachelor's in Engineering (ISTécnico, Lisbon) not completed — offset by 6 years of shipped production systems.</p></div>
+            <span class="signal-icon">◆</span>
+            <div><strong>Self-Directed Path</strong><p>Left an Engineering degree at ISTécnico (Lisbon) to build full-time — six years of shipped production systems since. The track record is the credential.</p></div>
           </li>
         </ul>
       </div>
@@ -285,7 +286,7 @@
   <section class="section section-alt" id="sources">
     <div class="wrap">
       <h2><span class="num">04</span> Data Sources</h2>
-      <p class="section-sub">Six independent platforms, built and shipped. Four repos are private — happy to walk through the code live. Two are open source, each with a live demo you can open right now.</p>
+      <p class="section-sub">Six independent platforms, built and shipped. Three you can open right now — two open-source repos with live demos, and a read-only Signalex demo on a synthetic dataset. The rest are private; I'm happy to walk through the code.</p>
 
       <div class="source-grid">
         <article class="source-card">
@@ -300,6 +301,47 @@
           </ul>
           <a class="source-link" href="https://signalex-demo-web.onrender.com/" target="_blank" rel="noopener">Open the live demo →</a>
           <a class="source-link" href="mailto:oleg.v.maksimov@gmail.com?subject=Signalex%20walkthrough">Request a walkthrough →</a>
+        </article>
+
+        <article class="source-card">
+          <div class="source-head">
+            <span class="source-status status-live">● LIVE</span>
+            <span class="source-id">VEHICLE_CATALOGUE</span>
+          </div>
+          <h3>Vehicle-Catalogue Crawler &amp; Reference API</h3>
+          <p>A zero-dependency crawler for a Luxembourg vehicle marketplace, paired with a reference backend that models how the catalogue would be served: a Fastify + PostgreSQL API typed end-to-end to a React client. Keyset (cursor) pagination with composite/partial/trigram indexes for faceted search, and a privacy-minimising contact flow — seller numbers never ship in catalogue payloads, revealed only through a dedicated, rate-limited endpoint. Dockerized, OpenAPI docs, CI. All demo data is synthetic.</p>
+          <ul class="source-tags">
+            <li>TypeScript</li><li>Fastify</li><li>PostgreSQL</li><li>React</li><li>Docker</li><li>OpenAPI</li>
+          </ul>
+          <a class="source-link" href="https://luxauto-api.onrender.com/" target="_blank" rel="noopener">Open the live demo →</a>
+          <a class="source-link" href="https://github.com/UncleLeggs/vehicle-catalogue-api" target="_blank" rel="noopener">Read the source on GitHub →</a>
+        </article>
+
+        <article class="source-card">
+          <div class="source-head">
+            <span class="source-status status-live">● LIVE</span>
+            <span class="source-id">SOFTGARDEN_CRAWLER</span>
+          </div>
+          <h3>ATS Discovery &amp; Job Crawler</h3>
+          <p>Finds every customer of an applicant-tracking system in the Common Crawl index, then crawls their listings weekly across three different career-site generations. <strong>761 live customers, 29,897 open jobs, 99.85% with full descriptions.</strong> Crawl, publish and deploy are chained in GitHub Actions — it redeploys its own dashboard on every run. Zero runtime dependencies, 66 tests.</p>
+          <ul class="source-tags">
+            <li>Node.js</li><li>Common Crawl</li><li>SQLite</li><li>Postgres</li><li>Docker</li><li>GitHub Actions</li><li>Fly.io</li>
+          </ul>
+          <a class="source-link" href="https://softgarden-crawler.fly.dev" target="_blank" rel="noopener">Open the live dashboard →</a>
+          <a class="source-link" href="https://github.com/UncleLeggs/softgarden-crawler" target="_blank" rel="noopener">Read the source on GitHub →</a>
+        </article>
+
+        <article class="source-card">
+          <div class="source-head">
+            <span class="source-status status-live">● LIVE</span>
+            <span class="source-id">RAG_API</span>
+          </div>
+          <h3>Retrieval-Augmented Q&amp;A API</h3>
+          <p>Node.js/TypeScript API answering questions over a markdown corpus — this very report's source material, in fact — with explainable, cited answers. Local embeddings (no API key for retrieval), Postgres + pgvector for similarity search, Claude for grounded generation. Ships with a Jest suite and a retrieval eval harness that runs in CI against a real pgvector container.</p>
+          <ul class="source-tags">
+            <li>Node.js</li><li>TypeScript</li><li>Postgres</li><li>pgvector</li><li>Claude</li><li>Jest</li>
+          </ul>
+          <a class="source-link" href="mailto:oleg.v.maksimov@gmail.com?subject=RAG%20API%20walkthrough">Request a walkthrough →</a>
         </article>
 
         <article class="source-card">
@@ -326,47 +368,6 @@
             <li>FastAPI</li><li>Python</li><li>React</li><li>TanStack Query</li><li>Docker</li>
           </ul>
           <a class="source-link" href="mailto:oleg.v.maksimov@gmail.com?subject=Mulinete%20walkthrough">Request a walkthrough →</a>
-        </article>
-
-        <article class="source-card">
-          <div class="source-head">
-            <span class="source-status status-live">● LIVE</span>
-            <span class="source-id">RAG_API</span>
-          </div>
-          <h3>Retrieval-Augmented Q&amp;A API</h3>
-          <p>Node.js/TypeScript API answering questions over a markdown corpus — this very report's source material, in fact — with explainable, cited answers. Local embeddings (no API key for retrieval), Postgres + pgvector for similarity search, Claude for grounded generation. Ships with a Jest suite and a retrieval eval harness that runs in CI against a real pgvector container.</p>
-          <ul class="source-tags">
-            <li>Node.js</li><li>TypeScript</li><li>Postgres</li><li>pgvector</li><li>Claude</li><li>Jest</li>
-          </ul>
-          <a class="source-link" href="mailto:oleg.v.maksimov@gmail.com?subject=RAG%20API%20walkthrough">Request a walkthrough →</a>
-        </article>
-
-        <article class="source-card">
-          <div class="source-head">
-            <span class="source-status status-live">● LIVE</span>
-            <span class="source-id">SOFTGARDEN_CRAWLER</span>
-          </div>
-          <h3>ATS Discovery &amp; Job Crawler</h3>
-          <p>Finds every customer of an applicant-tracking system in the Common Crawl index, then crawls their listings weekly across three different career-site generations. <strong>761 live customers, 29,897 open jobs, 99.85% with full descriptions.</strong> Crawl, publish and deploy are chained in GitHub Actions — it redeploys its own dashboard on every run. Zero runtime dependencies, 66 tests.</p>
-          <ul class="source-tags">
-            <li>Node.js</li><li>Common Crawl</li><li>SQLite</li><li>Postgres</li><li>Docker</li><li>GitHub Actions</li><li>Fly.io</li>
-          </ul>
-          <a class="source-link" href="https://softgarden-crawler.fly.dev" target="_blank" rel="noopener">Open the live dashboard →</a>
-          <a class="source-link" href="https://github.com/UncleLeggs/softgarden-crawler" target="_blank" rel="noopener">Read the source on GitHub →</a>
-        </article>
-
-        <article class="source-card">
-          <div class="source-head">
-            <span class="source-status status-live">● LIVE</span>
-            <span class="source-id">VEHICLE_CATALOGUE</span>
-          </div>
-          <h3>Vehicle-Catalogue Crawler &amp; Reference API</h3>
-          <p>A zero-dependency crawler for a Luxembourg vehicle marketplace, paired with a reference backend that models how the catalogue would be served: a Fastify + PostgreSQL API typed end-to-end to a React client. Keyset (cursor) pagination with composite/partial/trigram indexes for faceted search, and a privacy-minimising contact flow — seller numbers never ship in catalogue payloads, revealed only through a dedicated, rate-limited endpoint. Dockerized, OpenAPI docs, CI. All demo data is synthetic.</p>
-          <ul class="source-tags">
-            <li>TypeScript</li><li>Fastify</li><li>PostgreSQL</li><li>React</li><li>Docker</li><li>OpenAPI</li>
-          </ul>
-          <a class="source-link" href="https://luxauto-api.onrender.com/" target="_blank" rel="noopener">Open the live demo →</a>
-          <a class="source-link" href="https://github.com/UncleLeggs/vehicle-catalogue-api" target="_blank" rel="noopener">Read the source on GitHub →</a>
         </article>
       </div>
     </div>
@@ -402,27 +403,24 @@
   <!-- ============ LAB ============ -->
   <section class="section section-alt" id="lab">
     <div class="wrap">
-      <h2><span class="num">06</span> In the Lab</h2>
-      <p class="section-sub">Independent ventures currently in progress. This section updates as they ship — check back, or ask.</p>
+      <h2><span class="num">06</span> Recently Shipped</h2>
+      <p class="section-sub">What's landed lately — the latest entries in a steady habit of building around the day job.</p>
 
       <div class="lab-grid">
         <div class="lab-card">
-          <span class="lab-lock">🔒</span>
-          <h3>Project Alpha</h3>
-          <p>In stealth. Details to follow.</p>
-          <span class="lab-status">IN DEVELOPMENT</span>
+          <h3>Signalex public demo</h3>
+          <p>Stood up a read-only, synthetic-data demo of the scoring platform — real pipeline, zero personal data. <a href="https://signalex-demo-web.onrender.com/" target="_blank" rel="noopener">Open it →</a></p>
+          <span class="lab-status lab-status-done">SHIPPED · DEC 2026</span>
         </div>
         <div class="lab-card">
-          <span class="lab-lock">🔒</span>
-          <h3>Project Beta</h3>
-          <p>In stealth. Details to follow.</p>
-          <span class="lab-status">IN DEVELOPMENT</span>
+          <h3>Vehicle-Catalogue API, open-sourced</h3>
+          <p>Crawler + Fastify/PostgreSQL reference API, now public with a live demo. <a href="https://github.com/UncleLeggs/vehicle-catalogue-api" target="_blank" rel="noopener">GitHub →</a></p>
+          <span class="lab-status lab-status-done">SHIPPED · DEC 2026</span>
         </div>
         <div class="lab-card">
-          <span class="lab-lock">🔒</span>
-          <h3>Project Gamma</h3>
-          <p>In stealth. Details to follow.</p>
-          <span class="lab-status">IN DEVELOPMENT</span>
+          <h3>Softgarden crawler self-deploys</h3>
+          <p>A weekly GitHub Actions run re-crawls 761 ATS customers and redeploys its own dashboard. <a href="https://softgarden-crawler.fly.dev" target="_blank" rel="noopener">Dashboard →</a></p>
+          <span class="lab-status lab-status-done">SHIPPED · NOV 2026</span>
         </div>
       </div>
     </div>
@@ -431,8 +429,8 @@
   <!-- ============ CONTACT ============ -->
   <section class="section contact-section" id="contact">
     <div class="wrap">
-      <h2><span class="num">07</span> Request Access</h2>
-      <p class="section-sub">This report is current as of November 2026. For an interview, a live walkthrough, or the unredacted repos — reach out directly.</p>
+      <h2><span class="num">07</span> Get in Touch</h2>
+      <p class="section-sub">For an interview, a live walkthrough, or access to the private repos — reach out directly. Fastest by email.</p>
 
       <div class="contact-grid">
         <div class="contact-card">

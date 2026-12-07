@@ -245,13 +245,16 @@ h2 .num{font-family:var(--mono); color:var(--accent-dim); font-size:1rem}
 /* ===== Lab ===== */
 .lab-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:18px}
 .lab-card{
-  background:repeating-linear-gradient(135deg, var(--panel), var(--panel) 10px, rgba(255,255,255,.015) 10px, rgba(255,255,255,.015) 20px);
-  border:1px dashed var(--panel-border); border-radius:var(--radius); padding:24px; text-align:center;
+  background:var(--panel);
+  border:1px solid var(--panel-border); border-radius:var(--radius); padding:24px;
 }
 .lab-lock{font-size:1.6rem; display:block; margin-bottom:10px; opacity:.7}
-.lab-card h3{margin:0 0 6px; font-size:1rem; color:var(--ink-dim)}
-.lab-card p{margin:0 0 14px; color:var(--ink-faint); font-size:.82rem}
-.lab-status{font-family:var(--mono); font-size:.65rem; letter-spacing:.06em; color:var(--amber); border:1px solid rgba(242,184,75,.3); border-radius:999px; padding:4px 10px}
+.lab-card h3{margin:0 0 6px; font-size:1rem; color:var(--ink)}
+.lab-card p{margin:0 0 14px; color:var(--ink-dim); font-size:.82rem}
+.lab-card p a{color:var(--accent); text-decoration:none; white-space:nowrap}
+.lab-card p a:hover{text-decoration:underline}
+.lab-status{display:inline-block; font-family:var(--mono); font-size:.65rem; letter-spacing:.06em; color:var(--amber); border:1px solid rgba(242,184,75,.3); border-radius:999px; padding:4px 10px}
+.lab-status-done{color:var(--accent); border-color:rgba(53,230,168,.35)}
 
 /* ===== Contact ===== */
 .contact-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:16px; margin-bottom:32px}
