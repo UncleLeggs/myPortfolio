@@ -29,7 +29,7 @@
       { company: 'Datagatherers', role: 'Co-founder & Backend Developer', location: 'Lisbon, Portugal', start: '2019-07', end: '2023-09' },
     ],
     '/projects': [
-      { name: 'Signalex', desc: 'French company intelligence & health-scoring platform', status: 'private' },
+      { name: 'Signalex', desc: 'French company intelligence & health-scoring platform; live read-only demo on synthetic data', status: 'private', demo: 'signalex-demo-web.onrender.com' },
       { name: 'Data Collector', desc: 'Centralized multi-source data ingestion pipeline', status: 'private' },
       { name: 'Mulinete', desc: 'Full-stack company data extraction platform', status: 'private' },
       { name: 'RAG API', desc: 'Retrieval-augmented Q&A API over project docs (Postgres + pgvector + Claude)', status: 'private' },
