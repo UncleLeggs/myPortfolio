@@ -141,28 +141,9 @@ h2{font-size:1.6rem; margin:0 0 6px; display:flex; align-items:baseline; gap:12p
 h2 .num{font-family:var(--mono); color:var(--accent-dim); font-size:1rem}
 .section-sub{color:var(--ink-dim); margin:0 0 36px; max-width:62ch}
 
-/* ===== Score ===== */
-.score-grid{display:grid; grid-template-columns:260px 1fr; gap:40px; align-items:start}
-@media (max-width:780px){ .score-grid{grid-template-columns:1fr} }
-
-.gauge{
-  position:relative; width:220px; height:220px; border-radius:50%; margin:0 auto;
-  background:conic-gradient(var(--accent) calc(var(--pct, 0) * 1%), rgba(255,255,255,.08) 0);
-  display:flex; align-items:center; justify-content:center;
-  transition:background 1.4s cubic-bezier(.22,.9,.3,1);
-}
-.gauge::before{
-  content:""; position:absolute; inset:14px; border-radius:50%; background:var(--bg-alt);
-  box-shadow:inset 0 0 0 1px var(--panel-border);
-}
-.gauge-inner{position:relative; display:flex; flex-direction:column; align-items:center}
-.gauge-num{font-family:var(--mono); font-size:3rem; font-weight:800; color:var(--ink)}
-.gauge-max{font-family:var(--mono); color:var(--ink-faint); font-size:.9rem; margin-top:-6px}
-.gauge-grade{font-family:var(--mono); font-size:.72rem; letter-spacing:.08em; color:var(--ink-dim); margin-top:8px}
-.gauge-grade strong{color:var(--accent); font-size:.95rem}
-.gauge-caption{text-align:center; color:var(--ink-faint); font-family:var(--mono); font-size:.72rem; margin-top:16px}
-
-.signal-list{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px}
+/* ===== Signal Summary ===== */
+.signal-list{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2, 1fr); gap:14px}
+@media (max-width:780px){ .signal-list{grid-template-columns:1fr} }
 .signal{display:flex; gap:14px; padding:16px; background:var(--panel); border:1px solid var(--panel-border); border-radius:var(--radius)}
 .signal-icon{
   flex-shrink:0; width:30px; height:30px; border-radius:8px; display:flex; align-items:center; justify-content:center;
