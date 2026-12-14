@@ -273,7 +273,7 @@
   <section class="section section-alt" id="sources">
     <div class="wrap">
       <h2><span class="num">04</span> Data Sources</h2>
-      <p class="section-sub">Six independent platforms, built and shipped. Three you can open right now — two open-source repos with live demos, and a read-only Signalex demo on a synthetic dataset. The rest are private; I'm happy to walk through the code.</p>
+      <p class="section-sub">Seven independent platforms, built and shipped. Four you can open right now — three live demos and the open-source arXiv Search API; the rest are private, and I'm happy to walk through the code.</p>
 
       <div class="source-grid">
         <article class="source-card">
@@ -316,6 +316,19 @@
           </ul>
           <a class="source-link" href="https://softgarden-crawler.fly.dev" target="_blank" rel="noopener">Open the live dashboard →</a>
           <a class="source-link" href="https://github.com/UncleLeggs/softgarden-crawler" target="_blank" rel="noopener">Read the source on GitHub →</a>
+        </article>
+
+        <article class="source-card">
+          <div class="source-head">
+            <span class="source-status status-open">● OPEN SOURCE</span>
+            <span class="source-id">ARXIV_SEARCH_API</span>
+          </div>
+          <h3>arXiv Search API</h3>
+          <p>Real-time arXiv search returned as structured JSON, built to drop straight into <a href="https://www.searchapi.io" target="_blank" rel="noopener">SearchAPI.io</a>'s engine contract — the arXiv engine their 144-API catalogue is missing. Same <code>engine=</code> routing, <code>api_key</code> auth and response envelope, plus request coalescing, a TTL cache and a polite upstream rate-limiter. Also ships an MCP server exposing the same engine to AI agents. Typed end-to-end, tested against recorded arXiv fixtures, Dockerized with a one-click Render blueprint.</p>
+          <ul class="source-tags">
+            <li>Node.js</li><li>TypeScript</li><li>Express</li><li>MCP</li><li>Zod</li><li>Docker</li>
+          </ul>
+          <a class="source-link" href="https://github.com/UncleLeggs/arxiv-search-api" target="_blank" rel="noopener">Read the source on GitHub →</a>
         </article>
 
         <article class="source-card">

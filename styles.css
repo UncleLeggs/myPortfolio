@@ -193,6 +193,7 @@ h2 .num{font-family:var(--mono); color:var(--accent-dim); font-size:1rem}
 .source-head{display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; font-family:var(--mono); font-size:.72rem}
 .source-status{letter-spacing:.04em}
 .status-live{color:var(--accent)}
+.status-open{color:var(--accent)}
 .status-paused{color:var(--amber)}
 .source-id{color:var(--ink-faint)}
 .source-card h3{margin:0 0 10px; font-size:1.1rem}
