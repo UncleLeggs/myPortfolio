@@ -30,6 +30,7 @@
       { name: 'Signalex', desc: 'French company intelligence & health-scoring platform; live read-only demo on synthetic data', status: 'private', demo: 'signalex-demo-web.onrender.com' },
       { name: 'Vehicle-Catalogue API', desc: 'Crawler for a Luxembourg vehicle marketplace + a Fastify/PostgreSQL reference API typed end-to-end to a React client; keyset pagination, faceted search, privacy-minimising contact flow, Dockerized', status: 'public', repo: 'github.com/UncleLeggs/vehicle-catalogue-api', live: 'luxauto-api.onrender.com' },
       { name: 'Softgarden Crawler', desc: 'ATS customer discovery from Common Crawl + weekly job crawler; 761 companies, 29,897 jobs, 99.85% description coverage', status: 'public', repo: 'github.com/UncleLeggs/softgarden-crawler', live: 'softgarden-crawler.fly.dev' },
+      { name: 'arXiv Search API', desc: 'Real-time arXiv search as structured JSON in the SearchAPI.io engine contract — the engine their catalogue is missing; also ships an MCP server', status: 'public', repo: 'github.com/UncleLeggs/arxiv-search-api' },
       { name: 'RAG API', desc: 'Retrieval-augmented Q&A API over project docs (Postgres + pgvector + Claude)', status: 'private' },
       { name: 'Data Collector', desc: 'Centralized multi-source data ingestion pipeline', status: 'private' },
       { name: 'Mulinete', desc: 'Full-stack company data extraction platform', status: 'private' },
